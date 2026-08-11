@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="Demo cover art">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0a08"/>
+      <stop offset="100%" stop-color="#1c140c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#cd853f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0d0a08" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect width="400" height="400" fill="url(#glow)"/>
+  
+  <g stroke="#cd853f" stroke-width="0.9" opacity="0.35" fill="none">
+    <path d="M50 50 L350 50 L350 350 L50 350 Z"/>
+    <path d="M90 90 L310 90 L310 310 L90 310 Z"/>
+    <path d="M130 130 L270 130 L270 270 L130 270 Z"/>
+  </g>
+  <line x1="50" y1="50" x2="350" y2="350" stroke="#ffbf69" stroke-width="1" opacity="0.25"/>
+  <line x1="350" y1="50" x2="50" y2="350" stroke="#cd853f" stroke-width="1" opacity="0.25"/>
+  <circle cx="200" cy="200" r="18" fill="none" stroke="#ffbf69" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="200" cy="200" r="8" fill="#cd853f" opacity="0.5"/>
+</svg>

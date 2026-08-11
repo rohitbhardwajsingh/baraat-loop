@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="Demo cover art">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c0b10"/>
+      <stop offset="100%" stop-color="#1f1510"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#c9862a" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0c0b10" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect width="400" height="400" fill="url(#glow)"/>
+  
+  <g opacity="0.4" stroke="#c9862a" fill="none" stroke-width="1.2">
+    <polygon points="200,60 280,160 200,260 120,160"/>
+    <polygon points="200,100 250,160 200,220 150,160"/>
+  </g>
+  <polygon points="200,120 230,160 200,200 170,160" fill="#e8b86d" opacity="0.25"/>
+  <line x1="40" y1="320" x2="360" y2="320" stroke="#c9862a" stroke-width="0.8" opacity="0.3"/>
+  <line x1="80" y1="340" x2="320" y2="340" stroke="#e8b86d" stroke-width="0.8" opacity="0.25"/>
+  <circle cx="200" cy="160" r="6" fill="#e8b86d" opacity="0.8"/>
+</svg>
