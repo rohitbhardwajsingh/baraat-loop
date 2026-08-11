@@ -13,15 +13,25 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-## How music works (saloon-style)
+## Deploy on Netlify
 
-Playback uses the **official YouTube IFrame API** behind a custom player UI (hidden iframe).
+This project is Netlify-ready (`netlify.toml` + Next.js runtime plugin).
 
-Spotify / YouTube Music links in the top-right open your curated playlists on those platforms.
+1. Push this repo to GitHub
+2. In [Netlify](https://app.netlify.com): **Add new site → Import an existing project**
+3. Select the GitHub repo
+4. Build settings come from `netlify.toml` (`npm run build`)
+5. Deploy
+
+## How music works
+
+On-site playback uses the **YouTube IFrame API** behind a custom player UI.
+
+Spotify / YouTube Music links open your curated playlists on those platforms.
 
 ### Update the on-site playlist
 
-Edit `data/playlist.js`:
+Edit `data/playlist.js` and add:
 
 ```js
 {
@@ -30,13 +40,10 @@ Edit `data/playlist.js`:
   artist: "Artist Name",
   youtubeId: "YOUTUBE_VIDEO_ID",
   category: "wedding",
-  // optional: cover: "/covers/track-06.jpg"
 }
 ```
 
-Covers default to the YouTube thumbnail when `cover` is omitted.
-
-### Update external playlist links
+### External playlist links
 
 In `data/playlist.js`:
 
@@ -44,16 +51,16 @@ In `data/playlist.js`:
 export const externalPlaylists = {
   spotify: "https://open.spotify.com/playlist/YOUR_PLAYLIST",
   youtubeMusic: "https://music.youtube.com/playlist?list=YOUR_LIST",
-};
+}
 ```
 
-### Background image
+### Background
 
-Replace `public/bg.png` with your own shaadi atmosphere photo (full-bleed).
+Replace `public/bg.png` with your full-bleed art.
 
 ## Scripts
 
-- `npm run dev` — development server
-- `npm run build` — production build
-- `npm run start` — run production build
-- `npm run lint` — eslint
+- `npm run dev`
+- `npm run build`
+- `npm run start`
+- `npm run lint`
