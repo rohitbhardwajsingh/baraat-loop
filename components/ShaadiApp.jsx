@@ -4,6 +4,9 @@ import { playlist, externalPlaylists } from "@/data/playlist";
 import { useYouTubePlayer } from "@/hooks/useYouTubePlayer";
 import PlatformLinks from "./PlatformLinks";
 import DockPlayer from "./DockPlayer";
+import BrandMark from "./BrandMark";
+import SkyShots from "./SkyShots";
+import AnimatedShaadiBg from "./AnimatedShaadiBg";
 
 export default function ShaadiApp() {
   const player = useYouTubePlayer(playlist);
@@ -11,9 +14,7 @@ export default function ShaadiApp() {
 
   return (
     <div className="shaadi-root">
-      <div className="hero-bg" aria-hidden="true" />
-      <div className="hero-veil" aria-hidden="true" />
-      <div className="hero-grain" aria-hidden="true" />
+      <AnimatedShaadiBg />
 
       <header className="top-bar z-20">
         <PlatformLinks
@@ -23,9 +24,10 @@ export default function ShaadiApp() {
       </header>
 
       <main className="stage">
+        <SkyShots />
         <div className="stage__brand view-enter">
           <div className="stage__seal" aria-hidden="true">
-            <span className="stage__mark">💍</span>
+            <BrandMark className="stage__mark" />
           </div>
           <h1 className="stage__title">
             <span className="stage__title-main">Baraat</span>
